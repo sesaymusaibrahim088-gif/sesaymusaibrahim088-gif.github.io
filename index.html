@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official personal portfolio of Ibrahim Musa Sesay, a Computer Science student interested in software development and cybersecurity.">
+
+    <title>Ibrahim Musa Sesay | Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #263449;
+        }
+
+        .logo {
+            color: #f5c451;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #f1f5f9;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #f5c451;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 55px);
+            margin-bottom: 12px;
+        }
+
+        .hero h1 span {
+            color: #f5c451;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #b8c4d6;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #f5c451;
+            color: #0b1220;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            color: #f5c451;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            color: #cbd5e1;
+            max-width: 750px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .skills span {
+            background: #1e293b;
+            padding: 9px 16px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #263449;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">IMS.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Interests</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero" id="home">
+            <h1>Hello, I'm <span>Ibrahim Musa Sesay</span></h1>
+
+            <p>
+                Computer Science Student | Aspiring Software Developer |
+                Technology Enthusiast
+            </p>
+
+            <a href="#about" class="button">Discover My Journey</a>
+        </div>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Ibrahim Musa Sesay is a Computer Science student at the
+                University of Makeni, Sierra Leone, with a growing interest
+                in software development, web technologies and cybersecurity.
+
+                He is developing his technical knowledge through academic
+                studies, independent learning and practical programming
+                projects.
+
+                His interests include full-stack development, ethical
+                cybersecurity, computer networking and innovative
+                technology solutions.
+
+                He believes in continuous learning, practical
+                problem-solving and using technology to create
+                meaningful solutions.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Areas of Interest</h2>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Java</span>
+                <span>C Programming</span>
+                <span>Web Development</span>
+                <span>Cybersecurity</span>
+                <span>Computer Networking</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Learn. Build. Innovate.</p>
+        <p>&copy; 2026 Ibrahim Musa Sesay. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
